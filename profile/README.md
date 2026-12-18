@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./teju-labs.png" width="330" alt="Teju Labs">
+  <img src="./teju-labs-v2.png" width="330" alt="Teju Labs">
 </p>
 
 # Built on science.
